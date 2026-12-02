@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoDrive | Premium Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Auto<span>Drive.</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#cars">Cars</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Drive Your <span>Dream Car</span></h1>
+            <p>Discover luxury, performance and comfort.
+               Find the perfect car for your lifestyle.</p>
+            <a href="#cars" class="btn">Explore Cars</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About <span>AutoDrive</span></h2>
+        <p>
+            AutoDrive is your trusted destination for premium
+            automobiles. We provide quality vehicles, excellent
+            customer service and an unforgettable driving experience.
+        </p>
+    </section>
+
+    <section class="cars" id="cars">
+        <h2>Our Featured <span>Cars</span></h2>
+
+        <div class="car-container">
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Porsche sports car">
+                <h3>Porsche 911</h3>
+                <p>Luxury Sports Car</p>
+                <button onclick="showMessage('Porsche 911')">View Details</button>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800" alt="Mercedes car">
+                <h3>Mercedes Benz</h3>
+                <p>Premium Luxury Car</p>
+                <button onclick="showMessage('Mercedes Benz')">View Details</button>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800" alt="BMW car">
+                <h3>BMW M Series</h3>
+                <p>Powerful Performance</p>
+                <button onclick="showMessage('BMW M Series')">View Details</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our <span>Services</span></h2>
+        <div class="service-container">
+            <div class="service-box">
+                <h3>🚘 Car Sales</h3>
+                <p>Find your dream vehicle with us.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>🔧 Car Maintenance</h3>
+                <p>Professional vehicle maintenance services.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>🤝 Customer Support</h3>
+                <p>Friendly support whenever you need it.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact <span>Us</span></h2>
+        <form onsubmit="sendMessage(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 AutoDrive. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
